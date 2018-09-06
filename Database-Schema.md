@@ -1,76 +1,63 @@
-# `Users`
-## **column name** | **data type** | **details**    
+## `users`
+| column name       | data type | details                   |
+|:------------------|:---------:|:--------------------------|
+| `id`              | integer   | not null, primary key     |
+| `username`        | string    | not null, indexed         |
+| `review_count`    | integer   | not null, indexed, unique |
+| `img_url`         | string    | not null                  |             
+| `password_digest` | string    | not null                  |
+| `session_token`   | string    | not null, indexed, unique |
+| `created_at`      | datetime  | not null                  |
+| `updated_at`      | datetime  | not null                  |
 
-***
++ index on `username, unique: true`
++ index on `session_token, unique: true`
 
-* id          |         integer    |     primary key, not null
-* username     |        string      |    unique, not null
-* session_token  |      string       |   unique, not null
-* password_digest |     string       |   not null
-* review_count     |    integer       |  not null
-* created_at        |   datetime       | not null
-* updated_at         |  datetime       | not null
+## `business`
+| column name          | data type | details                        |
+|:---------------------|:---------:|:-------------------------------|
+| `id`                 | integer   | not null, primary key          |
+| `name`               | text      | not null                       |
+| `address`            | string    | not null, indexed              |
+| `phone_number`       | string    | not null                       |
+| `city`               | string    | not null, indexed              |
+| `state`              | string    | not null, indexed              |
+| `zip_code`           | integer   | not null, indexed              |
+| `stars`              | integer   | not null                       |
+| `owner`              | boolean   | not null                       |
+| `review_count`       | integer   | not null                       |
+| `hours`              | string    | not null                       |
+| `created_at`         | datetime  | not null                       |
+| `updated_at`         | datetime  | not null                       |
 
++ index on `address`, `city`, `state`, `zip_code`
 
-***
+## `review`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `business_id`     | integer   | not null, indexed, foreign key |             
+| `body`            | text      | not null                       |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
-
-# `Business`
-## **column name** | **data type** | **details**    
-
-***
-
-* id             |      integer      |   primary key, not null
-* name        |     string        |  unique, not null
-* address    |    string        |  unique, not null
-* phone_number | integer | unique, not null
-* city   |   string        |  not null
-* state         integer         not null
-* zip_code | integer | not null
-* stars    |      integer |        not null
-* review_count | integer | not null
-* created_at        |   datetime       | not null
-* updated_at     |      datetime   |     not null
-
-
-
-***
-# `Review`
-## **column name** | **data type** | **details**    
-
-***
-
-* id             |      integer      |   primary key, not null
-* user_id        |     integer        |  foreign_key, not null
-* business_id    |    integer        |  foreign_key, not null
-* body | text | not null
-* date   |   integer        |  not null
-* created_at        |   datetime       | not null
-* updated_at     |      datetime   |     not null
-
-***
-# `Photos`
-## **column name** | **data type** | **details**    
-
-***
-
-* id             |      integer      |   primary key, not null
-* business_id        |     integer        |  foreign_key, not null
-* user_id    |    integer        |  foreign_key
-* created_at        |   datetime       | not null
-* updated_at     |      datetime   |     not null
++ `user_id` references `users`  
++ `business_id` references `business`
++ index on `[:business_id, :user_id]`
++ index on `:user_id`
 
 
-***
-# `Hours`
-## **column name** | **data type** | **details**    
+## `photos`
+| column name       | data type | details                        |
+|:------------------|:---------:|:-------------------------------|
+| `id`              | integer   | not null, primary key          |
+| `user_id`         | integer   | not null, indexed, foreign key |
+| `business_id`     | integer   | not null, indexed, foreign key |             
+| `created_at`      | datetime  | not null                       |
+| `updated_at`      | datetime  | not null                       |
 
-***
-
-* id             |      integer      |   primary key, not null
-* business_id        |     integer        |  foreign_key, not null
-* created_at        |   datetime       | not null
-* updated_at     |      datetime   |     not null
-
-
-
++ `user_id` references `users`  
++ `business_id` references `business`
++ index on `:business_id`
++ index on `:user_id`
