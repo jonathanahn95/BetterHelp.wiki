@@ -5,7 +5,6 @@
 | `username`        | string    | not null, indexed         |
 | `review_count`    | integer   | not null, indexed, unique |
 | `img_url`         | string    | not null                  |   
-| `owner`           | boolean   | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -18,6 +17,7 @@
 | column name          | data type | details                        |
 |:---------------------|:---------:|:-------------------------------|
 | `id`                 | integer   | not null, primary key          |
+| `owner_id`           | integer   | optional, foreign_key          |
 | `name`               | text      | not null                       |
 | `address`            | string    | not null, indexed              |
 | `phone_number`       | string    | not null                       |
@@ -30,7 +30,8 @@
 | `created_at`         | datetime  | not null                       |
 | `updated_at`         | datetime  | not null                       |
 
-+ index on `address`, `city`, `state`, `zip_code`
++ `owner_id` references `users`  
++ index on `address`, `city`, `state`, `zip_code`, `owner_id`
 
 ## `review`
 | column name       | data type | details                        |
