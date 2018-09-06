@@ -4,7 +4,8 @@
 | `id`              | integer   | not null, primary key     |
 | `username`        | string    | not null, indexed         |
 | `review_count`    | integer   | not null, indexed, unique |
-| `img_url`         | string    | not null                  |             
+| `img_url`         | string    | not null                  |   
+| `owner`           | boolean   | not null                  |
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -24,7 +25,6 @@
 | `state`              | string    | not null, indexed              |
 | `zip_code`           | integer   | not null, indexed              |
 | `stars`              | integer   | not null                       |
-| `owner`              | boolean   | not null                       |
 | `review_count`       | integer   | not null                       |
 | `hours`              | string    | not null                       |
 | `created_at`         | datetime  | not null                       |
