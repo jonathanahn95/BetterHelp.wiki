@@ -1,4 +1,3 @@
-
 ## `users`
 | column name       | data type | details                   |
 |:------------------|:---------:|:--------------------------|
@@ -15,6 +14,11 @@
 
 + index on `username, unique: true`
 + index on `session_token, unique: true`
++ has many `reviews`
++ has many `businesses`
++ has one `photo`
+
+
 
 ## `business`
 | column name          | data type | details                        |
@@ -36,6 +40,12 @@
 | `updated_at`         | datetime  | not null                       |
 
 + index on `address`, `city`, `state`, `zip_code`, `business_category_id`
++ belongs to `owner`
++ belongs to `business category`
++ has many `photos`
++ has many `reviews`
+
+
 
 ## `review`
 | column name       | data type | details                        |
@@ -51,7 +61,11 @@
 + `user_id` references `users`  
 + `business_id` references `business`
 + index on `[:business_id, :user_id]`
-+ index on `:user_id
++ index on `:user_id`
++ belongs to `user`
++ belongs to `business`
+
+
 
 ## `business category`
 | column name       | data type | details                        |
@@ -62,6 +76,8 @@
 | `updated_at`      | datetime  | not null                       |
 
 + index on `:category`
++ has many `businesses`
+
 
 
 ## `photos`
@@ -77,3 +93,5 @@
 + `business_id` references `business`
 + index on `:business_id`
 + index on `:user_id`
++ belongs to `user`
++ belongs to `business`
