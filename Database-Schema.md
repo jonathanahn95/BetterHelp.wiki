@@ -8,7 +8,6 @@
 | `email`           | string    | not null, unique          |
 | `zip_code`        | integer   | not null                  |
 | `birthday`        | date      |                           |
-| `img_url`         | string    | not null                  |             
 | `password_digest` | string    | not null                  |
 | `session_token`   | string    | not null, indexed, unique |
 | `created_at`      | datetime  | not null                  |
@@ -71,7 +70,6 @@
 | `id`              | integer   | not null, primary key          |
 | `user_id`         | integer   | not null, indexed, foreign key |
 | `business_id`     | integer   | not null, indexed, foreign key |             
-| `img_url`         | string    | not null                       |             
 | `created_at`      | datetime  | not null                       |
 | `updated_at`      | datetime  | not null                       |
 
