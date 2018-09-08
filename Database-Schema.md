@@ -27,7 +27,7 @@
 | `owner_id`           | integer   |                                |
 | `name`               | text      | not null                       |
 | `address`            | string    | not null, indexed              |
-| `hours`              | integer   | not null                       |
+| `hours`              | string    | not null                       |
 | `phone_number`       | string    | not null                       |
 | `website`            | string    | not null                       |
 | `city`               | string    | not null, indexed              |
