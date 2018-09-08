@@ -17,7 +17,3 @@
 + `GET /api/business` - business index page
 + `POST /api/business` - create new business
 + `GET /api/business/:id` - business show page
-
-### `reviews`
-+ `GET /api/reviews` - relevant reviews
-+ `POST /api/reviews` - write a review
