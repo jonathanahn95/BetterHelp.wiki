@@ -27,6 +27,7 @@
             business_id: 1,
             body: "Chipotle all day everyday!!!!",
           }
+        }
       },
       2: {
         id: 1,
@@ -51,6 +52,7 @@
             business_id: 3,
             body: "App Academy is the best place bootcamp out there.",
           }
+        }
       },
       3: {
         id: 1,
@@ -75,7 +77,6 @@
           business_id: 2,
           body: "The cashier did a very bad job today",
         }
-
       }
     },
     users: {
