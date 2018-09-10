@@ -18,7 +18,15 @@
         zipCode: 10018,
         businessCategoryId: 1,
         latitude: 13.7,
-        longitude: 20.4
+        longitude: 20.4,
+        reviews: {
+          1: {
+            id: 1,
+            user_id: 1,
+            rating: 4,
+            business_id: 1,
+            body: "Chipotle all day everyday!!!!",
+          }
       },
       2: {
         id: 1,
@@ -34,7 +42,15 @@
         zipCode: 11201,
         businessCategoryId: 1,
         latitude: 20.7,
-        longitude: 20.0
+        longitude: 20.0,
+        reviews: {
+          2: {
+            id: 2,
+            user_id: 2,
+            rating: 5,
+            business_id: 3,
+            body: "App Academy is the best place bootcamp out there.",
+          }
       },
       3: {
         id: 1,
@@ -50,7 +66,16 @@
         zipCode: 10018,
         businessCategoryId: 2,
         latitude: 45.7,
-        longitude: 30.8
+        longitude: 30.8,
+        reviews: {
+        3: {
+          id: 3,
+          user_id: 1,
+          rating: 2,
+          business_id: 2,
+          body: "The cashier did a very bad job today",
+        }
+
       }
     },
     users: {
@@ -69,29 +94,6 @@
         email: "bobwade@gmail.com",
         zipCode: 10018,
         birthday: "06/21/2000",
-      }
-    },
-    reviews: {
-      1: {
-        id: 1,
-        user_id: 1,
-        rating: 4,
-        business_id: 1,
-        body: "Chipotle all day everyday!!!!",
-      },
-      2: {
-        id: 2,
-        user_id: 2,
-        rating: 5,
-        business_id: 3,
-        body: "App Academy is the best place bootcamp out there.",
-      },
-      3: {
-        id: 3,
-        user_id: 1,
-        rating: 2,
-        business_id: 2,
-        body: "The cashier did a very bad job today",
       }
     },
     business_category: {
