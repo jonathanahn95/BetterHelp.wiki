@@ -8,6 +8,6 @@
   + `Business Category Businesses`
 + `/business/:id/review/new`
   + `BusinessShow/Write a review`
-+ `/business/search?query=type`
++ `/search?query=type`
   + `Businesses by Search`
 
