@@ -13,7 +13,7 @@
 + `POST /api/session` - log in
 + `DELETE /api/session` - log out
 
-### `business`
-+ `GET /api/business` - business index page
-+ `POST /api/business` - create new business
-+ `GET /api/business/:id` - business show page
+### `businesses`
++ `GET /api/businesses` - business index page
++ `POST /api/businesses` - create new business
++ `GET /api/businesses/:id` - business show page
