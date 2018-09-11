@@ -128,5 +128,6 @@
     reviews: ["Body cannot be blank"],
   },
   session: { currentUserId: 25 }
+/// have a businessId array to keep track of the search results
 }
 ```
