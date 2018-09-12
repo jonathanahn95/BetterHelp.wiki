@@ -3,7 +3,7 @@
 + `/login`
   + `SessionForm`
 + `/signup`
-  + `SessionForm`
+  + `SignupForm`
 + `/business`
   + `Business Category Businesses`
 + `/business/:id/review/new`
