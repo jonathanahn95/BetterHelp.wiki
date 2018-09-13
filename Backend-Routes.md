@@ -6,7 +6,7 @@
 
 ### `users`
 + `POST /api/users` - sign up
-+ `GET /api/users/:id` - users show page
++ `GET /api/users/show` - users show page
 
 
 ### `session`
@@ -16,4 +16,4 @@
 ### `businesses`
 + `GET /api/businesses` - business index page
 + `POST /api/businesses` - create new business
-+ `GET /api/businesses/:id` - business show page
++ `GET /api/businesses/show` - business show page
